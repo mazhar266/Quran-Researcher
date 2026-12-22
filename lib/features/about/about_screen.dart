@@ -8,7 +8,7 @@ class AboutScreen extends StatelessWidget {
 
   /// The app's release version. Kept in step with `version:` in pubspec.yaml,
   /// which test/version_test.dart asserts.
-  static const version = '2.4.0';
+  static const version = '2.4.1';
 
   @override
   Widget build(BuildContext context) {
