@@ -11,7 +11,7 @@
 library;
 
 const String _base =
-    'https://cdn.hikmahinitiative.org/apps/quran-researcher/assets/';
+    'https://cdn.mazhar.fi/apps/quran-researcher/assets/';
 
 class CdnModule {
   /// Stable id used by the download manager and UI, e.g. 'tafsir:bn-tafsir-…',

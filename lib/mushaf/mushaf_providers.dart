@@ -36,7 +36,7 @@ final pageFontProvider =
   }
   ref.keepAlive();
   return family;
-});
+}, retry: retryModuleLoad);
 
 class MushafPageAyah {
   final int surah;

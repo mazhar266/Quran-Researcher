@@ -71,4 +71,4 @@ final tafsirEntryProvider = FutureProvider.family
   final html = row!.text;
   if (html == null || html.trim().isEmpty) return null;
   return TafsirEntry(bookSlug: key.bookSlug, groupKey: anchor, html: html);
-});
+}, retry: retryModuleLoad);

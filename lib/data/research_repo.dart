@@ -212,7 +212,7 @@ final dictEntriesProvider = FutureProvider.family
             ))
         .toList(),
   );
-});
+}, retry: retryModuleLoad);
 
 // -------------------------------------------------------------- similarities
 

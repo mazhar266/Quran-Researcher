@@ -1,6 +1,7 @@
 import 'package:drift/drift.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'cdn_catalog.dart';
 import 'open_db_native.dart' if (dart.library.js_interop) 'open_db_web.dart';
 
 /// core.db is built by etl/build.py and shipped as an asset, so there are no
@@ -45,6 +46,13 @@ final dbProvider = FutureProvider<AppDatabase>((ref) async {
   return db;
 });
 
+/// Missing files require user action. Propagate that state immediately through
+/// both the module and its dependent providers until download invalidates it.
+Duration? retryModuleLoad(int retryCount, Object error) {
+  if (error is ModuleNotDownloadedException) return null;
+  return ProviderContainer.defaultRetry(retryCount, error);
+}
+
 /// Lazily opened module databases (tafsir books, reciter audio), keyed by
 /// file name, e.g. 'tafsir_en-tafisr-ibn-kathir.db'. Kept open once used.
 final moduleDbProvider =
@@ -53,4 +61,4 @@ final moduleDbProvider =
   ref.onDispose(db.close);
   ref.keepAlive();
   return db;
-});
+}, retry: retryModuleLoad);

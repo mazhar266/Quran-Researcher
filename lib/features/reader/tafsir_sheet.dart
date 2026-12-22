@@ -89,10 +89,13 @@ class _TafsirContent extends ConsumerWidget {
             ),
             error: (e, _) => e is ModuleNotDownloadedException
                 ? Center(
-                    child: ModuleDownloadView(
-                      moduleId: 'tafsir:$bookSlug',
-                      title: context.l10n.tafsirNeedsDownload,
-                      body: context.l10n.tafsirNeedsDownloadBody,
+                    child: SingleChildScrollView(
+                      controller: scrollController,
+                      child: ModuleDownloadView(
+                        moduleId: 'tafsir:$bookSlug',
+                        title: context.l10n.tafsirNeedsDownload,
+                        body: context.l10n.tafsirNeedsDownloadBody,
+                      ),
                     ),
                   )
                 : Center(child: Text('Could not load tafsir.\n$e')),

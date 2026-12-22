@@ -1,6 +1,6 @@
 # Quran Researcher — Terms and Conditions and Privacy Policy
 
-**Last updated 14 December 2026**
+**Last updated 22 December 2026**
 
 Quran Researcher is developed by Mazhar Ahmed. This document covers the Android app distributed through Google Play.
 
@@ -20,7 +20,7 @@ The app searches its local database. It does not send your search terms, bookmar
 
 The online features use two services. Each receives your IP address, the requested file path, and standard technical information such as the time of the request and the software making it.
 
-- **Content downloads.** When you choose a tafsir book, the Arabic dictionary, or the Mushaf page fonts, the app requests that file from `cdn.hikmahinitiative.org`, served through Cloudflare. The file path identifies the resource you selected. The app checks the file size and SHA-256 checksum before saving the download for offline use.
+- **Content downloads.** When you choose a tafsir book, the Arabic dictionary, or the Mushaf page fonts, the app requests that file from `cdn.mazhar.fi`, served through Cloudflare. The file path identifies the resource you selected. The app checks the file size and SHA-256 checksum before saving the download for offline use.
 - **Audio playback.** When you start a recitation, the app requests audio from Tarteel at `audio-cdn.tarteel.ai`. These requests can identify the reciter and ayahs being loaded. The player may load upcoming ayahs in advance and continue streaming in the background. Android may display the ayah reference and reciter on your lock screen or connected media controls.
 
 The app uses HTTPS for these requests. The services process request information to deliver the files and may keep technical logs for security, troubleshooting, and reliability. Log retention depends on the service and its configuration. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/) and [Tarteel Privacy Policy](https://tarteel.ai/privacy) for more information.
