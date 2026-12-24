@@ -290,7 +290,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get developer => 'Developer';
+  String get developers => 'Developers';
 
   @override
   String get goToPage => 'Go to page';

@@ -92,7 +92,7 @@ class AboutScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(context.l10n.developer.toUpperCase(),
+                  Text(context.l10n.developers.toUpperCase(),
                       style: TextStyle(
                         fontSize: 11,
                         letterSpacing: 1.1,
@@ -109,6 +109,12 @@ class AboutScreen extends StatelessWidget {
                       style: const TextStyle(height: 1.4)),
                   Text('Dawra-e-Hadith from Qawmi Madrasa, Bangladesh',
                       style: const TextStyle(height: 1.4)),
+                  const SizedBox(height: 14),
+                  Text('Masrafi Anam',
+                      style: Theme.of(context).textTheme.titleMedium),
+                  const SizedBox(height: 6),
+                  const Text('Lead Flutter, Android & iOS Developer',
+                      style: TextStyle(height: 1.4)),
                 ],
               ),
             ),

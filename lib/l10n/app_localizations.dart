@@ -596,11 +596,11 @@ abstract class AppLocalizations {
   /// **'Page {number}'**
   String pageTitle(int number);
 
-  /// No description provided for @developer.
+  /// No description provided for @developers.
   ///
   /// In en, this message translates to:
-  /// **'Developer'**
-  String get developer;
+  /// **'Developers'**
+  String get developers;
 
   /// No description provided for @goToPage.
   ///

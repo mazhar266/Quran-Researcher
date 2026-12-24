@@ -11,7 +11,7 @@ import 'package:quran_app/features/about/about_screen.dart';
 import 'package:quran_app/l10n/l10n.dart';
 
 void main() {
-  testWidgets('about screen shows the developer credit', (tester) async {
+  testWidgets('about screen shows the developer credits', (tester) async {
     final bytes = File('assets/fonts/UthmanicHafs_V22.ttf').readAsBytesSync();
     await (FontLoader('UthmanicHafs')
           ..addFont(Future.value(ByteData.view(bytes.buffer))))
@@ -35,6 +35,8 @@ void main() {
     expect(find.text('BA in Islamic Studies from IOU'), findsOneWidget);
     expect(find.text('Dawra-e-Hadith from Qawmi Madrasa, Bangladesh'),
         findsOneWidget);
+    expect(find.text('Masrafi Anam'), findsOneWidget);
+    expect(find.text('Lead Flutter, Android & iOS Developer'), findsOneWidget);
     expect(find.text('v${AboutScreen.version}'), findsOneWidget);
   });
 }

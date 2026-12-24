@@ -288,7 +288,7 @@ class AppLocalizationsBn extends AppLocalizations {
   }
 
   @override
-  String get developer => 'ডেভেলপার';
+  String get developers => 'ডেভেলপারবৃন্দ';
 
   @override
   String get goToPage => 'পৃষ্ঠায় যান';
